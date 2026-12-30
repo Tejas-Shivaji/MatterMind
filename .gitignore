@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+playwright-report/
+test-results/
+
+# Environment & Local Storage
+.env
+.env.local
+*.db
+*.db-wal
+*.db-shm
+backend/storage/projects/
+backend/storage/workspaces/
+backend/storage/samples/
+backend/storage/*.db*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+backend/storage/
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
+frontend/pages-build/

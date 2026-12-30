@@ -1,0 +1,27 @@
+.mmDemo{min-height:100svh;padding:0 max(3vw,(100vw - 1550px)/2) 24px;background:radial-gradient(ellipse at 70% 0,#192741,transparent 53%),#090d14}
+.mmDemo header,.mmDemo strong,.mmDemo a,.mmTitle,.mmDemo nav,.mmDemo aside button,.mmDemo h2,.pinRow{display:flex;align-items:center;gap:10px}
+.mmDemo header{height:76px;border-bottom:1px solid #ffffff20}
+.mmDemo header>svg,.mmDemo h2 svg{color:#98baff}
+.mmDemo strong{font-size:23px;letter-spacing:-1px}
+.mmDemo small{font:12px Consolas,monospace;color:#9ebfff;letter-spacing:1.4px;text-transform:uppercase}
+.mmDemo header small{margin-left:16px;border-left:1px solid #52637a;padding-left:22px}
+.mmDemo header a{margin-left:auto;font-size:14px}
+.mmTitle{justify-content:space-between;padding:30px 0}
+.mmTitle h1{font-size:clamp(32px,4vw,62px);line-height:1.18;letter-spacing:-.055em;font-weight:600}
+.mmDemo nav{background:#080e19;padding:5px;border:1px solid #2c394c;border-radius:12px}
+.mmDemo button{cursor:pointer;transition:background .22s,color .22s}
+.mmDemo nav button,.mmDemo aside button{font-size:14px;text-align:left;color:#b3c3dc;padding:12px;border-radius:8px}
+.mmDemo nav button[aria-pressed=true]{background:#b3d0ff;color:#081329;font-weight:600}
+.mmLayout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:16px;animation:revealModel .5s both}
+.mmDemo aside{background:#111923;border:1px solid #ffffff18;border-radius:12px;padding:20px;overflow:auto;max-height:640px}
+.mmDemo aside button{width:100%}
+.mmDemo h2{font-weight:600;margin:7px 0}
+.mmDemo h2 span{margin-left:auto;color:#a2beef}
+.mmDemo aside p,.mmDemo footer{font-size:13px;color:#a6b6cc;padding:5px 0 18px}
+.mmDemo aside button:hover,.mmDemo aside button[aria-pressed=true]{background:#223b61;color:white}
+.mmDemo aside a{margin-top:24px;border-top:1px solid #ffffff20;padding:21px 0 4px;color:#b3d0ff;font-size:14px}
+.mmDemo footer{margin-top:18px}
+.mmDemo .pinRow button:last-child{width:auto}
+@keyframes revealModel{from{opacity:0;translate:0 8px}}
+@media(max-width:900px){.mmLayout{grid-template-columns:100%}.mmTitle{align-items:stretch;flex-direction:column;padding:18px 0}.mmDemo nav button{flex:1;text-align:center;font-size:13px;padding:10px 5px}.mmDemo header small{display:none}.mmDemo header{height:60px}.mmLayout>div{height:580px}.mmLayout select{max-width:135px}}
+@media(prefers-reduced-motion:reduce){.mmLayout{animation:none}}
